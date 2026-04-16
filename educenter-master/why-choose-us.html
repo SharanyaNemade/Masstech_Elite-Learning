@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="utf-8">
+  <title>Elite Next - Why Choose Us</title>
+
+  <!-- mobile responsive meta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  
+  <!-- ** Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- slick slider -->
+  <link rel="stylesheet" href="plugins/slick/slick.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+  <!-- animation css -->
+  <link rel="stylesheet" href="plugins/animate/animate.css">
+  <!-- aos -->
+  <link rel="stylesheet" href="plugins/aos/aos.css">
+  <!-- venobox popup -->
+  <link rel="stylesheet" href="plugins/venobox/venobox.css">
+
+  <!-- Main Stylesheet -->
+  <link href="css/style.css" rel="stylesheet">
+  
+  <!--Favicon-->
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  
+  <style>
+    /* Why Choose Us Custom Styles */
+    .why-hero {
+      position: relative;
+      padding: 120px 0 80px;
+      background: linear-gradient(135deg, #1e1e2d 0%, #0ea5e9 100%);
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+    .why-hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: url('images/backgrounds/hero-pattern.svg') repeat;
+      opacity: 0.1;
+      animation: pan 60s linear infinite;
+    }
+    @keyframes pan { 0% { background-position: 0 0; } 100% { background-position: 1000px 1000px; } }
+    .wcu-card {
+      background: #fff;
+      border: 1px solid rgba(14, 165, 233, 0.1);
+      border-radius: 8px;
+      padding: 30px;
+      margin-bottom: 30px;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+      height: 100%;
+    }
+    .wcu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(14, 165, 233, 0.15);
+      border-color: #0ea5e9;
+    }
+    .wcu-icon {
+      font-size: 3rem;
+      background: -webkit-linear-gradient(45deg, #4f46e5, #0ea5e9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+    .wcu-stats .count { font-size: 3rem; font-weight: 800; color: #4f46e5; }
+    .wcu-stats p { color: #64748b; font-weight: 500; font-size: 1.1rem; }
+  </style>
+
+</head>
+
+<body>
+  
+<!-- header -->
+<header class="fixed-top header">
+  <!-- top header -->
+  <div class="top-header py-2 bg-white">
+    <div class="container">
+      <div class="row no-gutters">
+        <div class="col-lg-4 text-center text-lg-left">
+          <a class="text-color mr-3" href="callto:+443003030266"><strong>CALL</strong> +44 300 303 0266</a>
+        </div>
+        <div class="col-lg-8 text-center text-lg-right">
+          <ul class="list-inline">
+            <li class="list-inline-item"><a class="text-uppercase text-color p-sm-2 py-2 px-0 d-inline-block" href="#" data-toggle="modal" data-target="#loginModal">login</a></li>
+            <li class="list-inline-item"><a class="text-uppercase text-color p-sm-2 py-2 px-0 d-inline-block" href="#" data-toggle="modal" data-target="#signupModal">register</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- navbar -->
+  <div class="navigation w-100">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light p-0">
+        <a class="navbar-brand logo-animated" href="index.html">
+          <img src="images/image.png" alt="Elite Next" class="img-fluid" style="max-height: 70px; max-width: 250px;">
+        </a>
+        <button class="navbar-toggler rounded-0" type="button" data-toggle="collapse" data-target="#navigation"
+          aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navigation">
+          <ul class="navbar-nav ml-auto text-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item active"><a class="nav-link" href="why-choose-us.html">Why Choose Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="courses.html">COURSES</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+<!-- /header -->
+
+<!-- 1. Hero Section -->
+<section class="why-hero">
+  <div class="container position-relative zindex-1">
+    <h1 class="text-white mb-3" data-aos="fade-up">Why Choose Us</h1>
+    <p class="lead text-white" data-aos="fade-up" data-aos-delay="100">Your Partner in Building a Successful Tech Career.</p>
+  </div>
+</section>
+
+<!-- 2. Key Highlights Section & 3. Detailed Sections -->
+<section class="section">
+  <div class="container">
+    <div class="row text-center mb-5">
+      <div class="col-12" data-aos="fade-up">
+        <h2>What Makes Us Industry Leaders</h2>
+        <p class="text-muted">We bridge the gap between academic learning and industry expectations.</p>
+      </div>
+    </div>
+    
+    <div class="row align-items-stretch">
+      <div class="col-lg-4 col-md-6" data-aos="fade-up">
+        <div class="wcu-card">
+          <i class="ti-briefcase wcu-icon"></i>
+          <h4>Placement Assistance</h4>
+          <p>We provide comprehensive job search support, helping you secure rewarding roles at leading tech companies. Our dedicated placement cell actively connects you with recruiters.</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="wcu-card">
+          <i class="ti-layers-alt wcu-icon"></i>
+          <h4>Industry-Oriented Curriculum</h4>
+          <p>Our syllabus is continually verified by active industry experts, ensuring you learn only the most relevant, modern tools and methodologies in use today.</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="wcu-card">
+          <i class="ti-user wcu-icon"></i>
+          <h4>Experienced Trainers</h4>
+          <p>Learn directly from professionals who have built enterprise-scale applications. Gain practical insights rather than just textbook theory.</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="wcu-card">
+          <i class="ti-blackboard wcu-icon"></i>
+          <h4>Real-World Projects</h4>
+          <p>We emphasize deep hands-on learning. Build a professional portfolio packed with responsive, enterprise-level applications before you graduate.</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="wcu-card">
+          <i class="ti-comments wcu-icon"></i>
+          <h4>Career Guidance & Mentorship</h4>
+          <p>Receive one-on-one sessions for resume structuring, interview prep, and long-term career planning to help navigate your potential pathways.</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="wcu-card">
+          <i class="ti-medall wcu-icon"></i>
+          <h4>Certification Support</h4>
+          <p>Earn a highly respected, industry-recognized certificate upon completion that verifies your competence to major corporate recruiters.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Stats Section -->
+<section class="section bg-light">
+  <div class="container">
+    <div class="row text-center wcu-stats">
+      <div class="col-lg-3 col-6 mb-4 mb-lg-0" data-aos="fade-up">
+        <span class="count" data-count="1000">0</span><span class="count" style="color:#4f46e5;">+</span>
+        <p>Students Trained</p>
+      </div>
+      <div class="col-lg-3 col-6 mb-4 mb-lg-0" data-aos="fade-up" data-aos-delay="100">
+        <span class="count" data-count="100">0</span><span class="count" style="color:#4f46e5;">+</span>
+        <p>Hiring Partners</p>
+      </div>
+      <div class="col-lg-3 col-6 mb-4 mb-lg-0" data-aos="fade-up" data-aos-delay="200">
+        <span class="count" data-count="95">0</span><span class="count" style="color:#4f46e5;">%</span>
+        <p>Placement Assistance</p>
+      </div>
+      <div class="col-lg-3 col-6 mb-4 mb-lg-0" data-aos="fade-up" data-aos-delay="300">
+        <span class="count" data-count="50">0</span><span class="count" style="color:#4f46e5;">+</span>
+        <p>Industry Projects</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CTA Section -->
+<section class="section" style="background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 text-center" data-aos="zoom-in">
+        <h2 class="text-white mb-4">Start Your Career Journey Today</h2>
+        <a href="courses.html" class="btn btn-outline-light" style="padding: 15px 40px; font-weight: bold; border-width: 2px;">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="footer bg-footer section border-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-sm-8 mb-5 mb-lg-0">
+          <!-- logo -->
+          <a class="logo-footer logo-animated" href="index.html" style="margin-bottom:20px; display:inline-block;">Elite <span>Next</span></a>
+          <ul class="list-unstyled">
+            <li class="mb-2">72 Corp, Metro Station, Saki Vihar Road, Andheri - 400072</li>
+            <li class="mb-2">+1 (2) 345 6789</li>
+            <li class="mb-2">contact@yourdomain.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- /footer -->
+
+<!-- WhatsApp Float Button (body-level: outside main content / overflow) -->
+<a href="https://wa.me/918450914743?text=Hello%20I%20am%20interested%20in%20your%20courses" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M16.05 1.7a14.34 14.34 0 00-12.16 21.9L2 30.34l6.87-1.8A14.32 14.32 0 1016.05 1.7zm0 24.13a11.95 11.95 0 01-6.1-1.68l-.44-.26-4.54 1.19 1.2-4.42-.28-.46a11.96 11.96 0 1110.16 5.63zm6.54-8.91c-.36-.18-2.13-1.05-2.46-1.17-.33-.12-.58-.18-.82.18-.24.36-.93 1.17-1.14 1.41-.21.24-.42.27-.78.09a9.8 9.8 0 01-2.88-1.78 10.87 10.87 0 01-2-2.5c-.21-.36-.02-.55.16-.73.16-.16-.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.63-.09-.18-.82-1.98-1.12-2.71-.3-.72-.6-.62-.82-.64h-.7c-.24 0-.64.09-.97.45s-1.27 1.24-1.27 3.03 1.3 3.52 1.48 3.76c.18.24 2.56 3.91 6.2 5.48 2.45 1.05 3.39 1.14 4.57.96 1.18-.18 3.8-1.55 4.34-3.05.54-1.5.54-2.79.38-3.05-.16-.26-.58-.41-.94-.59z"/>
+  </svg>
+</a>
+
+<!-- Chatbot Widget -->
+<div class="chatbot-widget">
+  <div class="chatbot-toggle" onclick="toggleChatbot()">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+  </div>
+  <div class="chatbot-popup" id="chatbotPopup">
+    <div class="chatbot-header"><h3>How can we help you?</h3><button class="chatbot-close" onclick="toggleChatbot()">×</button></div>
+    <div class="chatbot-body">
+      <div class="chatbot-questions" id="chatbotQuestions">
+        <button class="chatbot-question" onclick="showAnswer(this, 'We offer courses in Java Full Stack, MERN Stack, Python with AI, and Flutter with MERN. All courses include hands-on projects and placement assistance.')">What courses do you offer?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'MERN Stack and Python with AI are excellent for beginners. Both have easy learning curves and high job demand.')">Which course is best for beginners?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Course duration is 4-6 months, with 3-4 hours of classes per week. Flexible weekend batches available.')">What is the duration?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Yes! We provide 100% placement assistance with resume building, mock interviews, and direct job referrals to our hiring partners.')">Do you provide placement assistance?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Based on your course, you can get jobs like Full Stack Developer, Backend Developer, Frontend Developer, Mobile App Developer, or AI/ML Engineer. Average salary: ₹4-12 LPA.')">What jobs will I get after course?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Yes! All courses include 5-8 real-world projects to build your portfolio. You will work on industry-standard projects.')">Are projects included?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Fees range from ₹15,000 to ₹35,000 depending on the course. EMI options available. Contact us for current offers.')">What are the fees?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Yes, you receive an industry-recognized certificate upon course completion, which adds value to your resume.')">Do you provide certificates?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Absolutely! You can attend a free demo session. Contact us to schedule a demo class.')">Can I attend demo session?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'To enroll: 1) Fill the registration form on our website, 2) Pay the fee, 3) Start your learning journey. We guide you through each step.')">How to enroll?</button>
+      </div>
+    </div>
+    <div class="chatbot-input-area">
+      <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type your message..." onkeypress="handleKeyPress(event)">
+      <button class="chatbot-send" onclick="sendMessage()"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg></button>
+    </div>
+    <div style="padding: 0 20px 20px;">
+      <a href="https://wa.me/918450914743?text=Hello%20I%20am%20interested%20in%20your%20courses" class="chatbot-whatsapp" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Chat on WhatsApp</a>
+    </div>
+  </div>
+</div>
+<script>
+function toggleChatbot(){const p=document.getElementById('chatbotPopup');p.classList.toggle('active');}function showAnswer(b,a){const d=document.createElement('div');d.className='chatbot-answer';d.textContent=a;b.parentNode.insertBefore(d,b.nextSibling);b.style.display='none';}function sendMessage(){const i=document.getElementById('chatbotInput');const m=i.value.trim();if(m){const q=document.getElementById('chatbotQuestions');const d=document.createElement('div');d.className='chatbot-answer';d.textContent='Thanks for your message! Our team will get back to you shortly. For immediate assistance, please use the WhatsApp button below.';q.appendChild(d);i.value='';}}function handleKeyPress(e){if(e.key==='Enter')sendMessage();}
+</script>
+
+<!-- jQuery -->
+<script src="plugins/jQuery/jquery.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="plugins/bootstrap/bootstrap.min.js"></script>
+<!-- aos -->
+<script src="plugins/aos/aos.js"></script>
+<!-- Main Script -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

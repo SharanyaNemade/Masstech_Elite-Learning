@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="utf-8">
+  <title>Elite Next - Flutter with MERN Course</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+  <style>
+    .course-header {
+      padding: 100px 0 60px;
+      background: linear-gradient(135deg, #0ea5e9, #4f46e5);
+      color: white;
+    }
+    .highlight-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+      border-top: 4px solid #4f46e5;
+      height: 100%;
+    }
+    .highlight-card:hover { transform: translateY(-5px); }
+    .tech-icon { font-size: 2.5rem; color: #0ea5e9; margin-bottom: 15px; }
+    
+    .module-item {
+      border-left: 3px solid #0ea5e9;
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+    }
+    .module-item::before {
+      content: '';
+      position: absolute;
+      left: -11px;
+      top: 0;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: #fff;
+      border: 4px solid #4f46e5;
+    }
+    .module-item:last-child { border-left-color: transparent; }
+    
+    .project-card {
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 25px;
+      height: 100%;
+      border-left: 4px solid #f59e0b;
+      transition: transform 0.3s ease;
+    }
+    .project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+    .fade-up { animation: fadeUp 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
+    @keyframes fadeUp { 100% { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+
+<body>
+<header class="fixed-top header">
+  <div class="top-header py-2 bg-white">
+    <div class="container">
+      <div class="row no-gutters">
+        <div class="col-lg-4 text-center text-lg-left">
+          <a class="text-color mr-3" href="callto:+443003030266"><strong>CALL</strong> +44 300 303 0266</a>
+        </div>
+        <div class="col-lg-8 text-center text-lg-right">
+          <ul class="list-inline">
+            <li class="list-inline-item"><a class="text-uppercase text-color p-sm-2 py-2 px-0 d-inline-block" href="notice.html">notice</a></li>
+            <li class="list-inline-item"><a class="text-uppercase text-color p-sm-2 py-2 px-0 d-inline-block" href="login.html">login</a></li>
+            <li class="list-inline-item"><a class="text-uppercase text-color p-sm-2 py-2 px-0 d-inline-block" href="register.html">register</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="navigation w-100">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light p-0">
+        <a class="navbar-brand logo-animated" href="index.html">
+          <img src="images/image.png" alt="Elite Next" class="img-fluid" style="max-height: 70px; max-width: 250px;">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navigation">
+          <ul class="navbar-nav ml-auto text-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="courses.html">COURSES</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- Course Header -->
+<section class="course-header mt-5 pt-5">
+  <div class="container fade-up">
+    <div class="row align-items-center mt-4">
+      <div class="col-md-8">
+        <h1 class="text-white font-weight-bold mb-3">Flutter with MERN (Mobile + Backend)</h1>
+        <p class="lead text-light mb-4">Build beautiful, cross-platform Android & iOS apps driven by a powerful Node.js Backend.</p>
+        <div class="d-flex flex-wrap text-white">
+            <div class="mr-4 mb-2"><i class="ti-time mr-2"></i><strong>Duration:</strong> 16 Weeks</div>
+            <div class="mr-4 mb-2"><i class="ti-video-camera mr-2"></i><strong>Mode:</strong> Hybrid / Online</div>
+            <div class="mb-2"><i class="ti-medall mr-2"></i><strong>Certificate:</strong> Yes</div>
+        </div>
+      </div>
+      <div class="col-md-4 text-md-right mt-4 mt-md-0">
+        <a href="enroll.html" class="btn btn-light btn-lg px-5 py-3 font-weight-bold shadow-lg" style="color: #4f46e5; border-radius: 50px;">Enroll Now</a>
+        <a href="flutter-with-mern-syllabus.pdf" target="_blank" class="btn btn-outline-light btn-lg px-4 py-3 mt-3 d-block shadow-sm" style="border-radius: 50px;">Download Syllabus</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    
+    <!-- Overview & Highlight Cards -->
+    <div class="row mb-5">
+      <div class="col-lg-8 fade-up">
+        <h3 class="mb-3 font-weight-bold">Course Overview</h3>
+        <p class="text-muted" style="line-height: 1.8; font-size: 1.05rem;">
+          In this unique hybrid course, you will conquer the mobile ecosystem using Google's Flutter framework, alongside building scalable API backends utilizing the famous MERN stack (Node.js, Express, MongoDB). This curriculum is tailored entirely towards building production-grade mobile applications with cloud syncing capabilities.
+        </p>
+      </div>
+      <div class="col-lg-4 fade-up mt-4 mt-lg-0">
+        <div class="highlight-card bg-light border-top-0 border-left" style="border-left: 4px solid #0ea5e9;">
+          <h4 class="mb-3">Key Highlights</h4>
+          <ul class="list-unstyled text-muted">
+            <li class="mb-2"><i class="ti-check text-primary mr-2"></i>Industry-oriented curriculum</li>
+            <li class="mb-2"><i class="ti-check text-primary mr-2"></i>Interactive hands-on projects</li>
+            <li class="mb-2"><i class="ti-check text-primary mr-2"></i>100% Placement assistance</li>
+            <li><i class="ti-check text-primary mr-2"></i>Mentorship by Expert trainers</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tech Stack Icons -->
+    <div class="row mb-5 fade-up">
+        <div class="col-12">
+            <h3 class="mb-4 font-weight-bold">Tools & Technologies</h3>
+        </div>
+        <div class="col-sm-3 col-6 text-center mb-4">
+            <div class="highlight-card py-4">
+                <i class="ti-mobile tech-icon"></i>
+                <h5>Mobile UI</h5>
+                <p class="text-muted small">Dart, Flutter Widgets</p>
+            </div>
+        </div>
+        <div class="col-sm-3 col-6 text-center mb-4">
+            <div class="highlight-card py-4">
+                <i class="ti-server tech-icon text-success"></i>
+                <h5>Back-End</h5>
+                <p class="text-muted small">Node.js, Express.js</p>
+            </div>
+        </div>
+        <div class="col-sm-3 col-6 text-center mb-4">
+            <div class="highlight-card py-4">
+                <i class="ti-harddrives tech-icon text-warning"></i>
+                <h5>Database</h5>
+                <p class="text-muted small">MongoDB, Atlas</p>
+            </div>
+        </div>
+        <div class="col-sm-3 col-6 text-center mb-4">
+            <div class="highlight-card py-4">
+                <i class="ti-android tech-icon text-danger"></i>
+                <h5>Tools</h5>
+                <p class="text-muted small">Android Studio, Play Console</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Course Modules (Roadmap) -->
+    <div class="row mb-5 fade-up">
+      <div class="col-12">
+        <h3 class="mb-4 font-weight-bold">Course Modules</h3>
+        <div class="bg-light p-4 rounded" style="border: 1px solid #e2e8f0;">
+            <div class="module-item">
+                <h5 class="mb-1">1. Dart Programming Core</h5>
+                <p class="text-muted mb-0">OOP, asynchronous programming, streams, and fundamental syntax.</p>
+            </div>
+            <div class="module-item">
+                <h5 class="mb-1">2. Flutter Architecture & UI</h5>
+                <p class="text-muted mb-0">Stateless/Stateful widgets, Layouts, Navigation, and beautiful material design.</p>
+            </div>
+            <div class="module-item">
+                <h5 class="mb-1">3. State Management</h5>
+                <p class="text-muted mb-0">Efficiently managing dynamic data across views using Provider & Riverpod.</p>
+            </div>
+            <div class="module-item">
+                <h5 class="mb-1">4. Custom API Backend (MERN)</h5>
+                <p class="text-muted mb-0">Setting up Node.js APIs and connecting the Flutter app to the cloud Database.</p>
+            </div>
+            <div class="module-item pb-0 border-0">
+                <h5 class="mb-1">5. Distribute & Deploy</h5>
+                <p class="text-muted mb-0">Handling app permissions, generating signed APKs, and App Store guidelines.</p>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Real World Projects -->
+    <h3 class="mb-4 font-weight-bold fade-up">Real-World Projects</h3>
+    <div class="row mb-5 fade-up">
+        <div class="col-md-4 mb-4">
+            <div class="project-card">
+                <i class="ti-shopping-cart-full text-warning mb-3 d-block" style="font-size: 2rem;"></i>
+                <h5 class="font-weight-bold">Mobile E-Commerce</h5>
+                <p class="text-muted small">A responsive shopping application with fluid animations and a synced cart database.</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="project-card text-success" style="border-left-color: #10b981;">
+                <i class="ti-id-badge mb-3 d-block" style="font-size: 2rem;"></i>
+                <h5 class="font-weight-bold text-dark">Student App</h5>
+                <p class="text-muted small">A portal app containing attendance logs, grades, and real-time push notifications.</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="project-card text-primary" style="border-left-color: #0ea5e9;">
+                <i class="ti-comment-alt mb-3 d-block" style="font-size: 2rem;"></i>
+                <h5 class="font-weight-bold text-dark">Chat App</h5>
+                <p class="text-muted small">Leveraging WebSockets/Firebase to send and receive live messages on iOS & Android.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Career Opportunities & Eligibility -->
+    <div class="row fade-up">
+        <div class="col-md-6 mb-4">
+            <h3 class="mb-3 font-weight-bold">Career Opportunities</h3>
+            <ul class="list-styled text-muted">
+                <li>Flutter Developer</li>
+                <li>Mobile App Developer (iOS/Android)</li>
+                <li>Full Stack Mobile Engineer</li>
+                <li>Node.js API Developer</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-4 border-left">
+            <h3 class="mb-3 font-weight-bold pl-3">Eligibility</h3>
+            <ul class="list-styled text-muted pl-5">
+                <li>Undergraduates & Graduates (B.Tech, BCA, MCA, B.Sc)</li>
+                <li>Anyone passionate about launching their own startup apps</li>
+                <li>Basic programming fundamentals required.</li>
+            </ul>
+        </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="footer bg-footer section border-bottom">
+    <div class="container text-center text-white">
+        <h5>Elite Next Institute</h5>
+        <p class="mb-0">Empowering tech careers through expert training.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float Button (body-level: outside main content / overflow) -->
+<a href="https://wa.me/918450914743?text=Hello%20I%20am%20interested%20in%20your%20courses" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M16.05 1.7a14.34 14.34 0 00-12.16 21.9L2 30.34l6.87-1.8A14.32 14.32 0 1016.05 1.7zm0 24.13a11.95 11.95 0 01-6.1-1.68l-.44-.26-4.54 1.19 1.2-4.42-.28-.46a11.96 11.96 0 1110.16 5.63zm6.54-8.91c-.36-.18-2.13-1.05-2.46-1.17-.33-.12-.58-.18-.82.18-.24.36-.93 1.17-1.14 1.41-.21.24-.42.27-.78.09a9.8 9.8 0 01-2.88-1.78 10.87 10.87 0 01-2-2.5c-.21-.36-.02-.55.16-.73.16-.16-.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.63-.09-.18-.82-1.98-1.12-2.71-.3-.72-.6-.62-.82-.64h-.7c-.24 0-.64.09-.97.45s-1.27 1.24-1.27 3.03 1.3 3.52 1.48 3.76c.18.24 2.56 3.91 6.2 5.48 2.45 1.05 3.39 1.14 4.57.96 1.18-.18 3.8-1.55 4.34-3.05.54-1.5.54-2.79.38-3.05-.16-.26-.58-.41-.94-.59z"/>
+  </svg>
+</a>
+
+<!-- Chatbot Widget -->
+<div class="chatbot-widget">
+  <div class="chatbot-toggle" onclick="toggleChatbot()">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/>
+    </svg>
+  </div>
+  <div class="chatbot-popup" id="chatbotPopup">
+    <div class="chatbot-header">
+      <h3>How can we help you?</h3>
+      <button class="chatbot-close" onclick="toggleChatbot()">×</button>
+    </div>
+    <div class="chatbot-body">
+      <div class="chatbot-questions" id="chatbotQuestions">
+        <button class="chatbot-question" onclick="showAnswer(this, 'We offer courses in Java Full Stack, MERN Stack, Python with AI, and Flutter with MERN. All courses include hands-on projects and placement assistance.')">What courses do you offer?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'MERN Stack and Python with AI are excellent for beginners. Both have easy learning curves and high job demand.')">Which course is best for beginners?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Course duration is 4-6 months, with 3-4 hours of classes per week. Flexible weekend batches available.')">What is the duration?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Yes! We provide 100% placement assistance with resume building, mock interviews, and direct job referrals to our hiring partners.')">Do you provide placement assistance?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Based on your course, you can get jobs like Full Stack Developer, Backend Developer, Frontend Developer, Mobile App Developer, or AI/ML Engineer. Average salary: ₹4-12 LPA.')">What jobs will I get after course?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Yes! All courses include 5-8 real-world projects to build your portfolio. You will work on industry-standard projects.')">Are projects included?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Fees range from ₹15,000 to ₹35,000 depending on the course. EMI options available. Contact us for current offers.')">What are the fees?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Yes, you receive an industry-recognized certificate upon course completion, which adds value to your resume.')">Do you provide certificates?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'Absolutely! You can attend a free demo session. Contact us to schedule a demo class.')">Can I attend demo session?</button>
+        <button class="chatbot-question" onclick="showAnswer(this, 'To enroll: 1) Fill the registration form on our website, 2) Pay the fee, 3) Start your learning journey. We guide you through each step.')">How to enroll?</button>
+      </div>
+    </div>
+    <div class="chatbot-input-area">
+      <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type your message..." onkeypress="handleKeyPress(event)">
+      <button class="chatbot-send" onclick="sendMessage()">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+    <div style="padding: 0 20px 20px;">
+      <a href="https://wa.me/918450914743?text=Hello%20I%20am%20interested%20in%20your%20courses" class="chatbot-whatsapp" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+function toggleChatbot() {
+  const popup = document.getElementById('chatbotPopup');
+  popup.classList.toggle('active');
+}
+
+function showAnswer(button, answer) {
+  const answerDiv = document.createElement('div');
+  answerDiv.className = 'chatbot-answer';
+  answerDiv.textContent = answer;
+  button.parentNode.insertBefore(answerDiv, button.nextSibling);
+  button.style.display = 'none';
+}
+
+function sendMessage() {
+  const input = document.getElementById('chatbotInput');
+  const message = input.value.trim();
+  if (message) {
+    const questionsDiv = document.getElementById('chatbotQuestions');
+    const answerDiv = document.createElement('div');
+    answerDiv.className = 'chatbot-answer';
+    answerDiv.textContent = 'Thanks for your message! Our team will get back to you shortly. For immediate assistance, please use the WhatsApp button below.';
+    questionsDiv.appendChild(answerDiv);
+    input.value = '';
+  }
+}
+
+function handleKeyPress(event) {
+  if (event.key === 'Enter') {
+    sendMessage();
+  }
+}
+</script>
+
+<script src="plugins/jQuery/jquery.min.js"></script>
+<script src="plugins/bootstrap/bootstrap.min.js"></script>
+</body>
+</html>
